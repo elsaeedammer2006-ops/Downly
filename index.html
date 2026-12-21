@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Downly — نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك | Free Video Downloader for Windows &amp; Web</title>
-<meta name="description" content="Downly تطبيق مجاني بسيط وسريع لتنزيل الفيديوهات والصور من يوتيوب وإنستجرام وفيسبوك وتيك توك بجودات متعددة أو صوت MP3، وتقطيع أي فيديو لمقاطع قصيرة جاهزة للنشر — ويندوز وويب، من غير تسجيل. Free YouTube, Instagram, Facebook &amp; TikTok video downloader for Windows and web, with a built-in Shorts cutter." />
+<title>Downly — نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك | Free Video Downloader for Windows</title>
+<meta name="description" content="Downly تطبيق مجاني بسيط وسريع لتنزيل الفيديوهات والصور من يوتيوب وإنستجرام وفيسبوك وتيك توك بجودات متعددة أو صوت MP3، وتقطيع أي فيديو لمقاطع قصيرة جاهزة للنشر — تطبيق ويندوز، من غير تسجيل. Free YouTube, Instagram, Facebook &amp; TikTok video downloader for Windows, with a built-in Shorts cutter." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Downly — تنزيل فيديوهات ومقاطع قصيرة" />
 <meta property="og:description" content="نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك، وقطّع أي فيديو لمقاطع قصيرة جاهزة للنشر. من غير تسجيل." />
 <meta property="og:locale" content="ar_EG" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/svg+xml" href="logo.svg" />
 <meta name="keywords" content="Downly, تنزيل فيديو, تحميل فيديو يوتيوب, تنزيل ريلز انستجرام, تنزيل فيديو فيسبوك, تنزيل تيك توك, تحميل صوت MP3, مقاطع قصيرة, video downloader, youtube downloader, instagram reels downloader, facebook video downloader, tiktok downloader, mp3 downloader, shorts cutter, download Downly for Windows" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <meta name="author" content="Downly" />
@@ -18,8 +18,8 @@
 <link rel="alternate" hreflang="ar" href="https://elsaeedammer2006-ops.github.io/Downly/" />
 <link rel="alternate" hreflang="en" href="https://elsaeedammer2006-ops.github.io/Downly/" />
 <link rel="alternate" hreflang="x-default" href="https://elsaeedammer2006-ops.github.io/Downly/" />
-<link rel="apple-touch-icon" href="/icon-192.png" />
-<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="logo.svg" />
+<link rel="manifest" href="manifest.webmanifest" />
 <meta property="og:site_name" content="Downly" />
 <meta property="og:url" content="https://elsaeedammer2006-ops.github.io/Downly/" />
 <meta property="og:image" content="https://elsaeedammer2006-ops.github.io/Downly/og-image.png" />
@@ -29,7 +29,7 @@
 <meta property="og:locale:alternate" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Downly — نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك | Free Video Downloader" />
-<meta name="twitter:description" content="نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك، وقطّع أي فيديو لمقاطع قصيرة. Free video downloader for Windows &amp; web — no sign-up." />
+<meta name="twitter:description" content="نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك، وقطّع أي فيديو لمقاطع قصيرة. Free video downloader for Windows — no sign-up." />
 <meta name="twitter:image" content="https://elsaeedammer2006-ops.github.io/Downly/og-image.png" />
 <meta name="twitter:image:alt" content="Downly — YouTube, Instagram, Facebook and TikTok video downloader" />
 <script type="application/ld+json">
@@ -43,6 +43,7 @@
   "inLanguage": ["ar", "en"],
   "description": "تطبيق ويندوز مجاني لتنزيل الفيديوهات والصور من يوتيوب وإنستجرام وفيسبوك وتيك توك وتقطيع المقاطع القصيرة. Free Windows app to download videos and photos from YouTube, Instagram, Facebook and TikTok and cut Shorts.",
   "image": "https://elsaeedammer2006-ops.github.io/Downly/og-image.png",
+  "logo": "https://elsaeedammer2006-ops.github.io/Downly/logo.svg",
   "downloadUrl": "https://github.com/elsaeedammer2006-ops/Downly/releases/latest",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
@@ -66,7 +67,23 @@
     border-bottom:3px solid var(--ink);
   }
   .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-  .logo{font-size:28px;font-weight:900;letter-spacing:.5px}
+  .logo{font-size:28px;font-weight:900;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+  .logo img{width:40px;height:40px;display:block}
+  .hero-logo{width:clamp(96px,18vw,140px);height:auto;margin:0 auto 10px;display:block}
+  .desc{
+    background:var(--surface);border:3px solid var(--ink);border-radius:20px;
+    box-shadow:var(--shadow-lg);padding:36px 32px;
+  }
+  .desc p{margin:0 0 16px;font-size:17.5px}
+  .desc p:last-child{margin-bottom:0}
+  .desc .en{direction:ltr;text-align:left;color:var(--muted);font-size:16.5px}
+  .langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .lang{
+    background:var(--surface);border:3px solid var(--ink);border-radius:16px;
+    padding:24px;box-shadow:var(--shadow-lg);
+  }
+  .lang h3{margin:0 0 6px;font-size:20px;font-weight:900}
+  .lang p{margin:0;color:var(--muted);font-size:15.5px}
   .logo span{color:var(--accent)}
   .bar a.dl{
     background:var(--accent);color:#fff;text-decoration:none;font-weight:800;
@@ -137,7 +154,8 @@
   .final p{color:var(--muted);margin:0 auto 28px;max-width:520px}
 
   footer{border-top:3px solid var(--ink);padding:26px 0 34px;text-align:center;color:var(--muted);font-size:15px}
-  footer .logo{font-size:22px;color:var(--ink)}
+  footer .logo{font-size:22px;color:var(--ink);justify-content:center}
+  footer .logo img{width:32px;height:32px}
   footer a{color:var(--ink);font-weight:700}
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
@@ -149,7 +167,7 @@
 
 <header>
   <div class="wrap bar">
-    <div class="logo">Down<span>ly</span></div>
+    <div class="logo"><img src="logo.svg" alt="Downly logo" width="40" height="40" />Down<span>ly</span></div>
     <a class="dl" href="https://github.com/elsaeedammer2006-ops/Downly/releases/latest">نزّل لويندوز</a>
   </div>
 </header>
@@ -158,12 +176,12 @@
 
   <div class="hero">
     <div class="badge">مجاني · من غير تسجيل · من غير إعلانات مزعجة</div>
+    <img class="hero-logo" src="logo.svg" alt="شعار Downly" width="140" height="140" />
     <h1>Down<span>ly</span></h1>
     <p class="tagline">نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك، وقطّع أي فيديو لمقاطع قصيرة جاهزة للنشر.</p>
-    <p class="sub">حط اللينك، اختار الجودة، وخلاص. تطبيق ويندوز خفيف وسريع، أو جرّبه من المتصفح على طول.</p>
+    <p class="sub">حط اللينك، اختار الجودة، وخلاص. تطبيق ويندوز خفيف وسريع بينزّل ويقطّع على جهازك مباشرة.</p>
     <div class="cta">
       <a class="btn btn-primary" href="https://github.com/elsaeedammer2006-ops/Downly/releases/latest">نزّل لويندوز</a>
-      <a class="btn btn-ghost" href="/">جرّب نسخة الويب</a>
     </div>
     <div class="platforms">
       <span>YouTube</span><span>Instagram</span><span>Facebook</span><span>TikTok</span>
@@ -201,8 +219,35 @@
       </div>
       <div class="card">
         <div class="ico">🖥️</div>
-        <h3>ويندوز وويب</h3>
-        <p>تطبيق ويندوز كامل، ونفس التجربة من المتصفح لو مش عايز تثبّت حاجة.</p>
+        <h3>تطبيق ويندوز</h3>
+        <p>تطبيق ويندوز كامل بيشتغل على جهازك، وبيحدّث نفسه تلقائيًا لما تنزل نسخة جديدة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>إيه هو Downly؟</h2>
+    <p class="lead">وصف كامل للأداة وإمكانياتها.</p>
+    <div class="desc">
+      <p><strong>Downly</strong> تطبيق ويندوز مجاني لتنزيل الفيديوهات والصور من <strong>يوتيوب وإنستجرام وفيسبوك وتيك توك</strong>، وتقطيع أي فيديو إلى مقاطع قصيرة جاهزة للنشر. كل اللي عليك تلصق اللينك، والتطبيق بيتعرف على المنصة تلقائيًا وبيعرض لك معاينة للفيديو أو الصورة قبل ما تنزّل.</p>
+      <p>في التنزيل تقدر تختار الجودة اللي تناسبك — من 360 لحد 720 و1080 وأعلى حسب المتاح في المصدر — أو تنزّل <strong>الصوت بس</strong> من غير الفيديو. وتقدر تختار المجلد اللي الملفات هتتحفظ فيه على جهازك، والتنزيل بيتم بأجزاء متزامنة عشان يبقى سريع، مع متابعة حية للتقدم والسرعة والوقت المتبقي.</p>
+      <p>وفي تبويب <strong>«مقاطع قصيرة»</strong> تقدر تحوّل أي فيديو طويل لأجزاء قصيرة جاهزة للنشر: تختار مدة الجزء (30 ثانية أو دقيقة أو 3 دقائق)، وجودة الفيديو (1080 أو 720 أو 480 أو 360)، والمقاس — نفس مقاس الفيديو الأصلي، أو <strong>عمودي 9:16 بوضع الموبايل</strong> مع اختيارين: قصّ الصورة مع السحب يمين وشمال لظبط مكانها، أو خلفية ضبابية بتملأ الشاشة حوالين الفيديو. التقطيع بيتم بالتوازي عشان الأجزاء تخلص بسرعة، وكل جزء بيتحفظ ملفًا مستقلًا في مجلد خاص بالفيديو.</p>
+      <p>Downly من غير تسجيل ومن غير حسابات ومن غير إعلانات مزعجة، وبيشتغل كله على جهازك. والتطبيق بيتحقق من التحديثات وبيحدّث نفسه تلقائيًا، فدايمًا هتكون على أحدث نسخة من غير ما تنزّل حاجة بإيدك.</p>
+      <p class="en" lang="en"><strong>Downly</strong> is a free Windows app to download videos and photos from <strong>YouTube, Instagram, Facebook and TikTok</strong> in the quality you choose — up to 1080p and beyond when available — or audio only. Its built-in Shorts cutter splits any long video into ready-to-post clips (30 seconds, 1 minute or 3 minutes) in the original size or vertical 9:16, with drag-to-position cropping or a blurred-background fill. No sign-up, no ads, fast parallel downloading and cutting, and automatic updates.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>اللغات / Languages</h2>
+    <p class="lead">واجهة التطبيق بالعربي، والصفحة دي بالعربي والإنجليزي.</p>
+    <div class="langs">
+      <div class="lang">
+        <h3>العربية 🇪🇬</h3>
+        <p>واجهة تطبيق Downly بالعربية بالكامل (من اليمين لليسار)، بلهجة بسيطة قريبة من المستخدم.</p>
+      </div>
+      <div class="lang">
+        <h3>English</h3>
+        <p lang="en" dir="ltr" style="text-align:left">This page is bilingual (Arabic &amp; English), and Downly supports English platform names and terms throughout.</p>
       </div>
     </div>
   </section>
@@ -228,10 +273,9 @@
 
   <div class="final">
     <h2>جاهز تبدأ؟</h2>
-    <p>نزّل Downly لويندوز مجانًا، أو جرّب نسخة الويب دلوقتي من غير تثبيت.</p>
+    <p>نزّل Downly لويندوز مجانًا وابدأ التنزيل والتقطيع على جهازك على طول.</p>
     <div class="cta">
       <a class="btn btn-primary" href="https://github.com/elsaeedammer2006-ops/Downly/releases/latest">نزّل لويندوز</a>
-      <a class="btn btn-ghost" href="/">جرّب نسخة الويب</a>
     </div>
   </div>
 
@@ -239,7 +283,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="logo">Down<span style="color:var(--accent)">ly</span></div>
+    <div class="logo"><img src="logo.svg" alt="Downly logo" width="32" height="32" />Down<span style="color:var(--accent)">ly</span></div>
     <p>Downly © <span id="year">2026</span> · <a href="https://github.com/elsaeedammer2006-ops/Downly">المشروع على GitHub</a></p>
   </div>
 </footer>
