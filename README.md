@@ -1,51 +1,88 @@
-<div align="center">
+<p align="center">
+  <img src="logo.svg" alt="Downly logo" width="120" />
+</p>
 
-<img src="logo.svg" alt="Downly logo" width="120" height="120" />
+<h1 align="center">Downly</h1>
 
-# Downly
+<p align="center">
+  <strong>Free video &amp; photo downloader for Windows</strong><br/>
+  YouTube · Instagram · Facebook · TikTok — with a built-in Shorts cutter
+</p>
 
-**نزّل فيديوهات وصور من يوتيوب وإنستجرام وفيسبوك وتيك توك، وقطّع أي فيديو لمقاطع قصيرة جاهزة للنشر.**
-
-**Free Windows app to download videos & photos from YouTube, Instagram, Facebook and TikTok, with a built-in Shorts cutter.**
-
-[![Download Downly for Windows](https://img.shields.io/badge/Download-Downly%20for%20Windows-F26922?style=for-the-badge)](https://github.com/elsaeedammer2006-ops/Downly/releases/latest)
-
-[الصفحة التعريفية / Landing page](https://elsaeedammer2006-ops.github.io/Downly/)
-
-</div>
+<p align="center">
+  <a href="https://github.com/elsaeedammer2006-ops/Downly/releases/latest"><strong>⬇ Download for Windows</strong></a>
+  ·
+  <a href="https://elsaeedammer2006-ops.github.io/Downly/">Project page</a>
+</p>
 
 ---
 
-## إيه هو Downly؟
+## 👨‍💻 About the Developer
 
-**Downly** تطبيق ويندوز مجاني لتنزيل الفيديوهات والصور من **يوتيوب وإنستجرام وفيسبوك وتيك توك**، وتقطيع أي فيديو إلى مقاطع قصيرة جاهزة للنشر. كل اللي عليك تلصق اللينك، والتطبيق بيتعرف على المنصة تلقائيًا وبيعرض لك معاينة للفيديو أو الصورة قبل ما تنزّل.
+**Elsaeed Ahmed Amer** — *Software Engineer / Full Stack Developer*
 
-في التنزيل تقدر تختار الجودة اللي تناسبك — من 360 لحد 720 و1080 وأعلى حسب المتاح في المصدر — أو تنزّل **الصوت بس** من غير الفيديو. وتقدر تختار المجلد اللي الملفات هتتحفظ فيه على جهازك، والتنزيل بيتم بأجزاء متزامنة عشان يبقى سريع، مع متابعة حية للتقدم والسرعة والوقت المتبقي.
+Elsaeed Ahmed Amer is a software engineer and full stack developer who builds complete products end to end — from user interface and application logic to backend services, packaging and distribution. His work focuses on practical, fast tools that solve everyday problems with a clean, thoughtful user experience.
 
-وفي تبويب **«مقاطع قصيرة»** تقدر تحوّل أي فيديو طويل لأجزاء قصيرة جاهزة للنشر: تختار مدة الجزء (30 ثانية أو دقيقة أو 3 دقائق)، وجودة الفيديو (1080 أو 720 أو 480 أو 360)، والمقاس — نفس مقاس الفيديو الأصلي، أو **عمودي 9:16 بوضع الموبايل** مع اختيارين: قصّ الصورة مع السحب يمين وشمال لظبط مكانها، أو خلفية ضبابية بتملأ الشاشة حوالين الفيديو. التقطيع بيتم بالتوازي عشان الأجزاء تخلص بسرعة، وكل جزء بيتحفظ ملفًا مستقلًا في مجلد خاص بالفيديو.
+Downly is one of his flagship projects: a Windows desktop application designed, engineered and maintained entirely by him, combining a modern React and TypeScript frontend, a Node.js backend powered by yt-dlp and FFmpeg, and an Electron shell with automatic updates — a full product lifecycle, from first line of code to the installer on your machine.
 
-Downly من غير تسجيل ومن غير حسابات ومن غير إعلانات مزعجة، وبيشتغل كله على جهازك. والتطبيق بيتحقق من التحديثات وبيحدّث نفسه تلقائيًا، فدايمًا هتكون على أحدث نسخة من غير ما تنزّل حاجة بإيدك.
+## 📌 About the Project
 
-## About Downly
+Downly is a free Windows desktop application for downloading videos and photos from **YouTube, Instagram, Facebook and TikTok**. Paste any link and Downly detects the platform automatically, shows a preview, and lets you pick exactly what to save — no accounts, no clutter, no waiting around.
 
-**Downly** is a free Windows app to download videos and photos from **YouTube, Instagram, Facebook and TikTok** in the quality you choose — up to 1080p and beyond when available — or audio only. Paste a link and the app detects the platform automatically and shows a preview before you download. Its built-in Shorts cutter splits any long video into ready-to-post clips (30 seconds, 1 minute or 3 minutes) in the original size or vertical 9:16, with drag-to-position cropping or a blurred-background fill. No sign-up, no ads, fast parallel downloading and cutting, and automatic updates.
+Choose from the available qualities (360p up to 1080p and beyond), grab the audio track on its own, and pick the destination folder. Downloads run with parallel fragments and live speed and time-remaining indicators, so large files arrive as fast as your connection allows.
 
-## المميزات / Features
+Downly also includes a built-in **Shorts cutter**: turn any long video into 30-second, 1-minute or 3-minute parts at your chosen quality, either in the original dimensions or reframed to vertical 9:16 for mobile — with drag-to-position cropping or a blurred-background fill. Parts are cut in parallel and saved ready to publish.
 
-- 🎬 **جودات متعددة** — من 360 لحد 1080 وأعلى، فيديو وصور / Multiple qualities, video & photos
-- 🎵 **صوت بس** — نزّل الصوت لوحده من غير الفيديو / Audio-only downloads
-- ✂️ **مقاطع قصيرة** — أجزاء 30 ثانية / دقيقة / 3 دقائق، عمودي 9:16 قصّ مع سحب أو خلفية ضبابية / Shorts cutter with crop or blurred background
-- 🔓 **من غير تسجيل** — مفيش حسابات ولا خطوات زيادة / No sign-up
-- ⚡ **سريع** — تنزيل بأجزاء متزامنة وتقطيع بالتوازي / Fast parallel downloading & cutting
-- 🖥️ **تطبيق ويندوز** — بيشتغل على جهازك وبيحدّث نفسه تلقائيًا / Windows app with automatic updates
+The app keeps itself up to date automatically, so you always have the latest version without reinstalling anything by hand.
 
-## اللغات / Languages
+## ✨ Features
 
-- **العربية:** واجهة تطبيق Downly بالعربية بالكامل (من اليمين لليسار)، بلهجة بسيطة قريبة من المستخدم.
-- **English:** This page and the landing page are bilingual (Arabic & English), and Downly supports English platform names and terms throughout.
+- 🎬 **Multiple qualities** — download video and photos from 360p up to 1080p and higher
+- 🎵 **Audio only** — save the sound track on its own, without the video
+- ✂️ **Shorts cutter** — split any video into 30s / 1min / 3min parts, original size or vertical 9:16 (crop or blurred background)
+- ⚡ **Fast downloads** — parallel fragments and parallel cutting, with live speed and ETA
+- 🔓 **No sign-up** — open the app, paste the link, download
+- 🖥️ **Windows desktop app** — runs on your device and updates itself automatically
 
-## التنزيل / Download
+## 🛠️ Tech Stack
 
-[**Download Downly for Windows / نزّل Downly لويندوز**](https://github.com/elsaeedammer2006-ops/Downly/releases/latest)
+```
+Downly
+├── Frontend ─── React · TypeScript · Tailwind CSS · Vite
+├── Backend ──── Node.js · TypeScript · yt-dlp · FFmpeg
+├── Desktop ──── Electron · electron-builder · auto-update
+└── Infra ────── GitHub Releases · GitHub Pages · Vercel
+```
 
-الصفحة التعريفية: https://elsaeedammer2006-ops.github.io/Downly/
+| Layer | Technologies |
+|---|---|
+| **Frontend** | React, TypeScript, Tailwind CSS, Vite |
+| **Backend** | Node.js, TypeScript, yt-dlp, FFmpeg |
+| **Desktop** | Electron, electron-builder, electron-updater, NSIS |
+| **Tools & Infra** | GitHub Releases, GitHub Pages, Vercel, npm |
+
+## 🌐 Languages Used
+
+| Language | Used for |
+|---|---|
+| **TypeScript** | Frontend, backend & desktop — the core language |
+| **JavaScript** | Tooling and build configuration |
+| **HTML & CSS** | Interface markup and styling (Tailwind CSS) |
+| **Arabic & English** | App interface in Arabic; documentation in English |
+
+## 🚀 How It Works
+
+1. **Paste the link** — copy a video or photo link from any supported platform; Downly detects the platform automatically.
+2. **Choose quality & size** — preview the media and pick what you want, or use the Shorts tab to cut it into parts.
+3. **Download** — the file lands in the folder you chose, fast, with live progress.
+
+## ⬇️ Download
+
+**[Download Downly for Windows](https://github.com/elsaeedammer2006-ops/Downly/releases/latest)** — free, no sign-up.
+
+---
+
+<p align="center">
+  Developed by <strong>Elsaeed Ahmed Amer</strong> — Software Engineer / Full Stack Developer<br/>
+  © Downly. All rights reserved.
+</p>
