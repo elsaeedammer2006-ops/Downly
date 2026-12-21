@@ -24,17 +24,30 @@ in the quality you choose, or audio only — and cut any video into publish-read
 
 <br/>
 
-<img src="https://cdn.simpleicons.org/youtube/1b2a4a" alt="YouTube" width="34" height="34" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/instagram/1b2a4a" alt="Instagram" width="34" height="34" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/facebook/1b2a4a" alt="Facebook" width="34" height="34" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tiktok/1b2a4a" alt="TikTok" width="34" height="34" />
-
-<br/>
-
-**YouTube &nbsp;·&nbsp; Instagram &nbsp;·&nbsp; Facebook &nbsp;·&nbsp; TikTok**
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="48" height="48" />
+      <br/>
+      <strong>YouTube</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="48" height="48" />
+      <br/>
+      <strong>Instagram</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="48" height="48" />
+      <br/>
+      <strong>Facebook</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok" width="48" height="48" />
+      <br/>
+      <strong>TikTok</strong>
+    </td>
+  </tr>
+</table>
 
 </div>
 

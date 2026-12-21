@@ -84,11 +84,12 @@
   .hero h1{font-size:clamp(42px,7vw,64px);margin:0 0 14px;font-weight:800;letter-spacing:-.5px}
   .hero h1 .accent{color:var(--orange)}
   .hero p.tagline{font-size:clamp(17px,2.6vw,21px);color:#c9d6ea;max-width:680px;margin:0 auto 34px}
-  .platforms{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
-  .platforms span{
-    border:1px solid rgba(255,255,255,.28);color:#e8eff9;border-radius:999px;
-    padding:6px 16px;font-size:14px;font-weight:600;background:rgba(255,255,255,.06);
+  .platforms{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:40px}
+  .platforms figure{
+    margin:0;width:96px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;
   }
+  .platforms img{width:48px;height:48px;display:block}
+  .platforms figcaption{color:#e8eff9;font-size:15px;font-weight:700}
   .hero .note{margin-top:18px;color:#9db1cf;font-size:14px}
   /* Sections */
   section{padding:72px 0}
@@ -197,7 +198,10 @@
     <p class="tagline">Download videos and photos from YouTube, Instagram, Facebook and TikTok — in the quality you choose, or audio only — and cut any video into publish-ready Shorts.</p>
     <a class="btn" href="https://github.com/elsaeedammer2006-ops/Downly/releases/download/v1.1.4/Downly-Setup-1.1.4.exe">⬇&nbsp; Download for Windows</a>
     <div class="platforms">
-      <span>YouTube</span><span>Instagram</span><span>Facebook</span><span>TikTok</span>
+      <figure><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="48" height="48" /><figcaption>YouTube</figcaption></figure>
+      <figure><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="48" height="48" /><figcaption>Instagram</figcaption></figure>
+      <figure><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="48" height="48" /><figcaption>Facebook</figcaption></figure>
+      <figure><img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok" width="48" height="48" /><figcaption>TikTok</figcaption></figure>
     </div>
     <p class="note">Free · No sign-up · Windows desktop app</p>
   </div>
