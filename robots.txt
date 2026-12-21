@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elsaeedammer2006-ops.github.io/Downly/sitemap.xml
