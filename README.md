@@ -9,6 +9,7 @@ Download videos and photos from YouTube, Instagram, Facebook and TikTok — and 
 <br>
 
 <a href="https://github.com/elsaeedammer2006-ops/Downly/releases/download/v1.1.4/Downly-Setup-1.1.4.exe"><img src="https://img.shields.io/badge/Download_for_Windows-F26922?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+<a href="https://elsaeedammer2006-ops.github.io/Downly/"><img src="https://img.shields.io/badge/Project_Page-1b2a4a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Project Page"></a>
 
 <br><br>
 
