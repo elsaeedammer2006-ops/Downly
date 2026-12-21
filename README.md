@@ -11,11 +11,7 @@ in the quality you choose, or audio only — and cut any video into publish-read
 
 <br/>
 
-[![Version](https://img.shields.io/badge/version-v1.1.4-1b2a4a?style=flat-square&logo=github&logoColor=white)](https://github.com/elsaeedammer2006-ops/Downly/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows-1b2a4a?style=flat-square&logo=windows11&logoColor=white)](#download)
-[![Downloads](https://img.shields.io/github/downloads/elsaeedammer2006-ops/Downly/total?style=flat-square&color=F26922&logo=github&logoColor=white&label=downloads)](https://github.com/elsaeedammer2006-ops/Downly/releases)
-[![Price](https://img.shields.io/badge/price-Free-F26922?style=flat-square&logo=opensourceinitiative&logoColor=white)](#download)
-[![Auto Update](https://img.shields.io/badge/auto--update-enabled-1b2a4a?style=flat-square&logo=electron&logoColor=white)](#features)
+**Version v1.1.4** &nbsp;·&nbsp; **Windows** &nbsp;·&nbsp; **Free** &nbsp;·&nbsp; **Auto-update**
 
 <br/>
 
@@ -104,27 +100,27 @@ without reinstalling anything by hand.
 
 | Feature | Description |
 |---|---|
-| ![Quality](https://img.shields.io/badge/Multiple_Qualities-360p_to_1080p%2B-1b2a4a?style=flat-square&logo=vlcmediaplayer&logoColor=white) | Download video and photos from 360p up to 1080p and higher, exactly at the quality that suits you. |
-| ![Audio](https://img.shields.io/badge/Audio_Only-Audio_Track-F26922?style=flat-square&logo=audiomack&logoColor=white) | Save the sound track on its own, without the video. |
-| ![Shorts](https://img.shields.io/badge/Shorts_Cutter-30s_%7C_1min_%7C_3min-1b2a4a?style=flat-square&logo=youtubeshorts&logoColor=white) | Split any video into ready-to-publish parts, in the original size or vertical 9:16 with crop or blurred background. |
-| ![Speed](https://img.shields.io/badge/Fast_Downloads-Parallel-F26922?style=flat-square&logo=speedtest&logoColor=white) | Parallel fragments and parallel cutting, with live speed and estimated time remaining. |
-| ![No sign-up](https://img.shields.io/badge/No_Sign--Up-No_Account-1b2a4a?style=flat-square&logo=letsencrypt&logoColor=white) | Open the app, paste the link, download. No accounts and no extra steps. |
-| ![Windows](https://img.shields.io/badge/Windows_App-Auto--Update-F26922?style=flat-square&logo=windows11&logoColor=white) | A complete Windows desktop application that runs on your device and updates itself automatically. |
+| **Multiple Qualities**<br/>360p to 1080p+ | Download video and photos from 360p up to 1080p and higher, exactly at the quality that suits you. |
+| **Audio Only** | Save the sound track on its own, without the video. |
+| **Shorts Cutter**<br/>30s / 1min / 3min | Split any video into ready-to-publish parts, in the original size or vertical 9:16 with crop or blurred background. |
+| **Fast Downloads** | Parallel fragments and parallel cutting, with live speed and estimated time remaining. |
+| **No Sign-Up** | Open the app, paste the link, download. No accounts and no extra steps. |
+| **Windows App**<br/>auto-update | A complete Windows desktop application that runs on your device and updates itself automatically. |
 
 ## Tech Stack
 
-<div align="center">
-
-[![React](https://img.shields.io/badge/React-1b2a4a?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-1b2a4a?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1b2a4a?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com)
-[![Vite](https://img.shields.io/badge/Vite-1b2a4a?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
-[![Node.js](https://img.shields.io/badge/Node.js-1b2a4a?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
-[![Electron](https://img.shields.io/badge/Electron-1b2a4a?style=for-the-badge&logo=electron&logoColor=9FEAF9)](https://www.electronjs.org)
-[![FFmpeg](https://img.shields.io/badge/FFmpeg-1b2a4a?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://ffmpeg.org)
-[![GitHub](https://img.shields.io/badge/GitHub-1b2a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-
-</div>
+<table align="center">
+<tr>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="40" height="40" /><br/><strong>React</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="40" height="40" /><br/><strong>TypeScript</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="40" height="40" /><br/><strong>Tailwind CSS</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="Vite" width="40" height="40" /><br/><strong>Vite</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="40" height="40" /><br/><strong>Node.js</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/electron/47848F" alt="Electron" width="40" height="40" /><br/><strong>Electron</strong></td>
+<td align="center" width="100"><img src="https://cdn.simpleicons.org/ffmpeg/007808" alt="FFmpeg" width="40" height="40" /><br/><strong>FFmpeg</strong></td>
+<td align="center" width="100"><strong>yt-dlp</strong><br/>media engine</td>
+</tr>
+</table>
 
 ```text
 Downly
@@ -141,31 +137,29 @@ Downly
 | **Desktop** | Electron, electron-builder, electron-updater, NSIS |
 | **Tools &amp; Infra** | GitHub Releases, GitHub Pages, npm |
 
-## Languages
+## Languages Used
 
-<div align="center">
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-Core_Language-1b2a4a?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-Tooling-F26922?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-Markup-1b2a4a?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS-Styling-F26922?style=flat-square&logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-
-</div>
+<table align="center">
+<tr>
+<td align="center" width="140"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="44" height="44" /><br/><strong>TypeScript</strong></td>
+<td align="center" width="140"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="44" height="44" /><br/><strong>HTML</strong></td>
+<td align="center" width="140"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="44" height="44" /><br/><strong>Tailwind CSS</strong></td>
+</tr>
+</table>
 
 | Language | Used for |
 |---|---|
 | **TypeScript** | Frontend, backend and desktop — the core language of the project |
-| **JavaScript** | Tooling and build configuration |
-| **HTML &amp; CSS** | Interface markup and styling, with Tailwind CSS |
-| **Arabic &amp; English** | App interface in Arabic; documentation in English |
+| **HTML** | Interface markup |
+| **Tailwind CSS** | Interface styling |
 
 ## How It Works
 
 | Step | What you do |
 |---|---|
-| ![Step 1](https://img.shields.io/badge/Step_1-Paste_the_Link-1b2a4a?style=flat-square) | Copy a video or photo link from any supported platform and paste it into Downly. The platform is detected automatically. |
-| ![Step 2](https://img.shields.io/badge/Step_2-Choose_Quality-F26922?style=flat-square) | Preview the media and pick the quality and size you want, or open the Shorts tab to cut the video into parts. |
-| ![Step 3](https://img.shields.io/badge/Step_3-Download-1b2a4a?style=flat-square&logo=windows11&logoColor=white) | The file lands in the folder you chose, fast, with live progress, speed and time remaining. |
+| **Step 1 — Paste the Link** | Copy a video or photo link from any supported platform and paste it into Downly. The platform is detected automatically. |
+| **Step 2 — Choose Quality** | Preview the media and pick the quality and size you want, or open the Shorts tab to cut the video into parts. |
+| **Step 3 — Download** | The file lands in the folder you chose, fast, with live progress, speed and time remaining. |
 
 ## Download
 
@@ -178,7 +172,7 @@ Downly
 <br/>
 
 [![Project Page](https://img.shields.io/badge/Project_Page-elsaeedammer2006--ops.github.io%2FDownly-1b2a4a?style=flat-square&logo=githubpages&logoColor=white)](https://elsaeedammer2006-ops.github.io/Downly/)
-[![All Releases](https://img.shields.io/badge/All_Releases-GitHub-1b2a4a?style=flat-square&logo=github&logoColor=white)](https://github.com/elsaeedammer2006-ops/Downly/releases)
+[All Releases](https://github.com/elsaeedammer2006-ops/Downly/releases)
 
 </div>
 

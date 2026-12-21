@@ -85,7 +85,7 @@
   .hero h1 .accent{color:var(--orange)}
   .hero p.tagline{font-size:clamp(17px,2.6vw,21px);color:#c9d6ea;max-width:680px;margin:0 auto 34px}
   .platforms{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:40px}
-  .platforms figure{
+  .platforms figure{background:transparent;
     margin:0;width:96px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;
   }
   .platforms img{width:48px;height:48px;display:block}
@@ -143,6 +143,8 @@
     background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
     padding:24px;box-shadow:var(--shadow);text-align:center;
   }
+  .lang img{display:block;margin:0 auto 10px;background:transparent}
+  .lang{text-align:center}
   .lang .name{font-size:20px;font-weight:800;color:var(--navy)}
   .lang .use{color:var(--muted);font-size:14.5px;margin-top:6px}
   /* Steps */
@@ -331,10 +333,9 @@
     <p class="eyebrow">Languages Used</p>
     <h2>Languages in the project</h2>
     <div class="langs">
-      <div class="lang"><div class="name">TypeScript</div><div class="use">Frontend, backend &amp; desktop — the core language</div></div>
-      <div class="lang"><div class="name">JavaScript</div><div class="use">Tooling and build configuration</div></div>
-      <div class="lang"><div class="name">HTML &amp; CSS</div><div class="use">Interface markup and styling (Tailwind CSS)</div></div>
-      <div class="lang"><div class="name">Arabic &amp; English</div><div class="use">App interface in Arabic; documentation in English</div></div>
+      <div class="lang"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="44" height="44" /><div class="name">TypeScript</div><div class="use">Frontend, backend &amp; desktop — the core language</div></div>
+      <div class="lang"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="44" height="44" /><div class="name">HTML</div><div class="use">Interface markup</div></div>
+      <div class="lang"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="44" height="44" /><div class="name">Tailwind CSS</div><div class="use">Interface styling</div></div>
     </div>
   </div>
 </section>
