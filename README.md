@@ -98,60 +98,57 @@ without reinstalling anything by hand.
 
 ## Features
 
-| Feature | Description |
-|---|---|
-| **Multiple Qualities**<br/>360p to 1080p+ | Download video and photos from 360p up to 1080p and higher, exactly at the quality that suits you. |
-| **Audio Only** | Save the sound track on its own, without the video. |
-| **Shorts Cutter**<br/>30s / 1min / 3min | Split any video into ready-to-publish parts, in the original size or vertical 9:16 with crop or blurred background. |
-| **Fast Downloads** | Parallel fragments and parallel cutting, with live speed and estimated time remaining. |
-| **No Sign-Up** | Open the app, paste the link, download. No accounts and no extra steps. |
-| **Windows App**<br/>auto-update | A complete Windows desktop application that runs on your device and updates itself automatically. |
+<table>
+<tr>
+<td width="33%" valign="top"><h4>Multiple Qualities</h4><sub>Video and photos from 360p up to 1080p and higher — exactly the quality that suits you.</sub></td>
+<td width="33%" valign="top"><h4>Audio Only</h4><sub>Save the sound track on its own, without the video.</sub></td>
+<td width="33%" valign="top"><h4>Shorts Cutter</h4><sub>30s / 1min / 3min parts, original size or vertical 9:16 with crop or blurred background.</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h4>Fast Downloads</h4><sub>Parallel fragments and parallel cutting, with live speed and time remaining.</sub></td>
+<td width="33%" valign="top"><h4>No Sign-Up</h4><sub>Open the app, paste the link, download. No accounts, no extra steps.</sub></td>
+<td width="33%" valign="top"><h4>Windows App</h4><sub>A complete desktop application that runs on your device and updates itself automatically.</sub></td>
+</tr>
+</table>
 
-## Tech Stack
+## Languages & Technologies Used
+
+Everything literally used in the Downly codebase, grouped by layer:
+
+### Frontend
 
 <table align="center">
-<tr>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="40" height="40" /><br/><strong>React</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="40" height="40" /><br/><strong>TypeScript</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="40" height="40" /><br/><strong>Tailwind CSS</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="Vite" width="40" height="40" /><br/><strong>Vite</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="40" height="40" /><br/><strong>Node.js</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/electron/47848F" alt="Electron" width="40" height="40" /><br/><strong>Electron</strong></td>
-<td align="center" width="100"><img src="https://cdn.simpleicons.org/ffmpeg/007808" alt="FFmpeg" width="40" height="40" /><br/><strong>FFmpeg</strong></td>
-<td align="center" width="100"><strong>yt-dlp</strong><br/>media engine</td>
-</tr>
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="36" height="36" /><br/><sub><strong>TypeScript</strong></sub></td><td align="center" width="110"><br/><sub><strong>TSX / JSX</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="36" height="36" /><br/><sub><strong>HTML</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/css/663399" alt="CSS" width="36" height="36" /><br/><sub><strong>CSS</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS v4" width="36" height="36" /><br/><sub><strong>Tailwind CSS v4</strong></sub></td></tr>
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React 18" width="36" height="36" /><br/><sub><strong>React 18</strong></sub></td><td align="center" width="110"><br/><sub><strong>React DOM</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="Vite" width="36" height="36" /><br/><sub><strong>Vite</strong></sub></td><td align="center" width="110"><br/><sub><strong>@tailwindcss/vite</strong></sub></td><td align="center" width="110"><br/><sub><strong>@vitejs/plugin-react</strong></sub></td></tr>
+</table>
+
+### Backend
+
+<table align="center">
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="36" height="36" /><br/><sub><strong>TypeScript</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="36" height="36" /><br/><sub><strong>Node.js</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/express/000000" alt="Express" width="36" height="36" /><br/><sub><strong>Express</strong></sub></td><td align="center" width="110"><br/><sub><strong>CORS</strong></sub></td><td align="center" width="110"><br/><sub><strong>yt-dlp</strong></sub></td></tr>
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/ffmpeg/007808" alt="FFmpeg" width="36" height="36" /><br/><sub><strong>FFmpeg</strong></sub></td><td align="center" width="110"><br/><sub><strong>Server-Sent Events</strong></sub></td></tr>
+</table>
+
+### Desktop
+
+<table align="center">
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/electron/47848F" alt="Electron" width="36" height="36" /><br/><sub><strong>Electron</strong></sub></td><td align="center" width="110"><br/><sub><strong>electron-builder</strong></sub></td><td align="center" width="110"><br/><sub><strong>electron-updater</strong></sub></td><td align="center" width="110"><br/><sub><strong>NSIS</strong></sub></td></tr>
+</table>
+
+### Tooling & Infra
+
+<table align="center">
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/npm/CB3837" alt="npm" width="36" height="36" /><br/><sub><strong>npm</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="36" height="36" /><br/><sub><strong>Git</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="36" height="36" /><br/><sub><strong>GitHub</strong></sub></td><td align="center" width="110"><br/><sub><strong>GitHub Releases</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages" width="36" height="36" /><br/><sub><strong>GitHub Pages</strong></sub></td></tr>
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/vercel/000000" alt="Vercel" width="36" height="36" /><br/><sub><strong>Vercel</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/json/000000" alt="JSON" width="36" height="36" /><br/><sub><strong>JSON</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="36" height="36" /><br/><sub><strong>Markdown</strong></sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/svg/FFB13B" alt="SVG" width="36" height="36" /><br/><sub><strong>SVG</strong></sub></td></tr>
 </table>
 
 ```text
 Downly
-├── Frontend ─── React · TypeScript · Tailwind CSS · Vite
-├── Backend ──── Node.js · TypeScript · yt-dlp · FFmpeg
+├── Frontend ─── TypeScript · TSX/JSX · HTML · CSS · Tailwind CSS v4 · React 18 · React DOM · Vite · @tailwindcss/vite · @vitejs/plugin-react
+├── Backend ──── TypeScript · Node.js · Express · CORS · yt-dlp · FFmpeg · Server-Sent Events
 ├── Desktop ──── Electron · electron-builder · electron-updater · NSIS
-└── Infra ────── GitHub Releases · GitHub Pages · npm
+└── Tooling ──── npm · Git · GitHub · GitHub Releases · GitHub Pages · Vercel · JSON · Markdown · SVG
 ```
-
-| Layer | Technologies |
-|---|---|
-| **Frontend** | React, TypeScript, Tailwind CSS, Vite |
-| **Backend** | Node.js, TypeScript, yt-dlp, FFmpeg |
-| **Desktop** | Electron, electron-builder, electron-updater, NSIS |
-| **Tools &amp; Infra** | GitHub Releases, GitHub Pages, npm |
-
-## Languages Used
-
-<table align="center">
-<tr>
-<td align="center" width="140"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="44" height="44" /><br/><strong>TypeScript</strong></td>
-<td align="center" width="140"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="44" height="44" /><br/><strong>HTML</strong></td>
-<td align="center" width="140"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="44" height="44" /><br/><strong>Tailwind CSS</strong></td>
-</tr>
-</table>
-
-| Language | Used for |
-|---|---|
-| **TypeScript** | Frontend, backend and desktop — the core language of the project |
-| **HTML** | Interface markup |
-| **Tailwind CSS** | Interface styling |
 
 ## How It Works
 

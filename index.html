@@ -113,12 +113,12 @@
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:36px}
   .card{
     background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-    padding:28px;box-shadow:var(--shadow);
+    padding:24px;box-shadow:var(--shadow);
   }
   section.alt .card{background:var(--bg)}
   .card .icon{font-size:30px;line-height:1;margin-bottom:14px}
-  .card h3{margin:0 0 8px;color:var(--navy);font-size:19px}
-  .card p{margin:0;color:var(--muted);font-size:15.5px}
+  .card h3{margin:0 0 6px;color:var(--navy);font-size:16.5px}
+  .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
   /* Tech stack */
   .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:36px}
   .stack .col{
@@ -176,6 +176,13 @@
     html{scroll-behavior:auto}
     .btn{transition:none}
   }
+
+  .group{color:var(--navy);font-size:17px;margin:34px 0 14px;text-transform:uppercase;letter-spacing:.5px}
+  .techs{display:flex;flex-wrap:wrap;gap:18px}
+  .tech{margin:0;width:104px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;background:transparent}
+  .tech img{display:block;background:transparent}
+  .tech .noicon{width:30px;height:30px;display:block}
+  .tech figcaption{font-size:13px;font-weight:600;color:var(--muted);line-height:1.35}
 </style>
 </head>
 <body>
@@ -187,7 +194,7 @@
       <a href="#developer">Developer</a>
       <a href="#about">About</a>
       <a href="#features">Features</a>
-      <a href="#stack">Tech Stack</a>
+      <a href="#stack">Technologies</a>
       <a class="btn small" href="https://github.com/elsaeedammer2006-ops/Downly/releases/download/v1.1.4/Downly-Setup-1.1.4.exe">Download</a>
     </nav>
   </div>
@@ -277,68 +284,20 @@
 
 <section id="stack" class="alt">
   <div class="wrap">
-    <p class="eyebrow">Tech Stack</p>
-    <h2>Built with</h2>
-    <p class="lead">Downly is a full stack TypeScript project: one shared codebase powering the interface and services, wrapped as a Windows desktop application.</p>
-    <div class="stack">
-      <div class="col">
-        <h3><span class="dot">●</span> Frontend</h3>
-        <ul>
-          <li>React <small>UI</small></li>
-          <li>TypeScript <small>language</small></li>
-          <li>Tailwind CSS <small>styling</small></li>
-          <li>Vite <small>build tool</small></li>
-        </ul>
-      </div>
-      <div class="col">
-        <h3><span class="dot">●</span> Backend</h3>
-        <ul>
-          <li>Node.js <small>runtime</small></li>
-          <li>TypeScript <small>language</small></li>
-          <li>yt-dlp <small>media engine</small></li>
-          <li>FFmpeg <small>video processing</small></li>
-        </ul>
-      </div>
-      <div class="col">
-        <h3><span class="dot">●</span> Desktop</h3>
-        <ul>
-          <li>Electron <small>app shell</small></li>
-          <li>electron-builder <small>installer</small></li>
-          <li>electron-updater <small>auto-update</small></li>
-          <li>NSIS <small>Windows setup</small></li>
-        </ul>
-      </div>
-      <div class="col">
-        <h3><span class="dot">●</span> Tools &amp; Infra</h3>
-        <ul>
-          <li>GitHub <small>releases &amp; updates</small></li>
-          <li>GitHub Pages <small>this page</small></li>
-          <li>Vercel <small>deployment</small></li>
-          <li>npm <small>packages</small></li>
-        </ul>
-      </div>
-    </div>
-    <div class="tree" aria-label="Project structure">
-<pre><span class="o">Downly</span>
-├── Frontend ─── React · TypeScript · Tailwind CSS · Vite
-├── Backend ──── Node.js · TypeScript · yt-dlp · FFmpeg
-├── Desktop ──── Electron · electron-builder · auto-update
-└── Infra ────── GitHub Releases · GitHub Pages · Vercel</pre>
-    </div>
+    <p class="eyebrow">Languages &amp; Technologies Used</p>
+    <h2>Everything in the codebase</h2>
+    <p class="lead">Every language, framework, library and tool literally used to build Downly, grouped by layer.</p>
+    <h3 class="group">Frontend</h3>
+    <div class="techs"><figure class="tech"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="30" height="30" /><figcaption>TypeScript</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>TSX / JSX</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="30" height="30" /><figcaption>HTML</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/css/663399" alt="CSS" width="30" height="30" /><figcaption>CSS</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS v4" width="30" height="30" /><figcaption>Tailwind CSS v4</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React 18" width="30" height="30" /><figcaption>React 18</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>React DOM</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="Vite" width="30" height="30" /><figcaption>Vite</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>@tailwindcss/vite</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>@vitejs/plugin-react</figcaption></figure></div>
+    <h3 class="group">Backend</h3>
+    <div class="techs"><figure class="tech"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="30" height="30" /><figcaption>TypeScript</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" width="30" height="30" /><figcaption>Node.js</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/express/000000" alt="Express" width="30" height="30" /><figcaption>Express</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>CORS</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>yt-dlp</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/ffmpeg/007808" alt="FFmpeg" width="30" height="30" /><figcaption>FFmpeg</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>Server-Sent Events</figcaption></figure></div>
+    <h3 class="group">Desktop</h3>
+    <div class="techs"><figure class="tech"><img src="https://cdn.simpleicons.org/electron/47848F" alt="Electron" width="30" height="30" /><figcaption>Electron</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>electron-builder</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>electron-updater</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>NSIS</figcaption></figure></div>
+    <h3 class="group">Tooling & Infra</h3>
+    <div class="techs"><figure class="tech"><img src="https://cdn.simpleicons.org/npm/CB3837" alt="npm" width="30" height="30" /><figcaption>npm</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="30" height="30" /><figcaption>Git</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="30" height="30" /><figcaption>GitHub</figcaption></figure><figure class="tech"><span class="noicon"></span><figcaption>GitHub Releases</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages" width="30" height="30" /><figcaption>GitHub Pages</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/vercel/000000" alt="Vercel" width="30" height="30" /><figcaption>Vercel</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/json/000000" alt="JSON" width="30" height="30" /><figcaption>JSON</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="30" height="30" /><figcaption>Markdown</figcaption></figure><figure class="tech"><img src="https://cdn.simpleicons.org/svg/FFB13B" alt="SVG" width="30" height="30" /><figcaption>SVG</figcaption></figure></div>
   </div>
 </section>
 
-<section id="languages">
-  <div class="wrap">
-    <p class="eyebrow">Languages Used</p>
-    <h2>Languages in the project</h2>
-    <div class="langs">
-      <div class="lang"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="44" height="44" /><div class="name">TypeScript</div><div class="use">Frontend, backend &amp; desktop — the core language</div></div>
-      <div class="lang"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" width="44" height="44" /><div class="name">HTML</div><div class="use">Interface markup</div></div>
-      <div class="lang"><img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" alt="Tailwind CSS" width="44" height="44" /><div class="name">Tailwind CSS</div><div class="use">Interface styling</div></div>
-    </div>
-  </div>
-</section>
 
 <section class="alt">
   <div class="wrap">
