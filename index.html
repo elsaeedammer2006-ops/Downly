@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Downly — Free Video Downloader for Windows</title>
-<meta name="description" content="Downly is a free Windows app to download videos and photos from YouTube, Instagram, Facebook and TikTok, and cut any video into Shorts. No sign-up." />
-<meta name="keywords" content="Downly, video downloader, youtube downloader, instagram reels downloader, facebook video downloader, tiktok downloader, shorts cutter, download videos free" />
-<meta name="robots" content="index, follow" />
+<meta name="description" content="Downly is a free Windows app to download videos and photos from YouTube, Instagram, Facebook and TikTok, and cut any video into Shorts. Developed by Elsaeed Ahmed Amer. No sign-up." />
+<meta name="keywords" content="Downly, video downloader, youtube downloader, instagram reels downloader, facebook video downloader, tiktok downloader, shorts cutter, download videos free, Elsaeed Ahmed Amer" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <meta name="author" content="Elsaeed Ahmed Amer" />
 <meta name="theme-color" content="#1b2a4a" />
 <link rel="canonical" href="https://elsaeedammer2006-ops.github.io/Downly/" />
@@ -27,7 +27,9 @@
   "name": "Downly",
   "operatingSystem": "Windows",
   "applicationCategory": "MultimediaApplication",
+  "softwareVersion": "1.1.4",
   "description": "Free Windows app to download videos and photos from YouTube, Instagram, Facebook and TikTok, and cut any video into Shorts.",
+  "url": "https://elsaeedammer2006-ops.github.io/Downly/",
   "downloadUrl": "https://github.com/elsaeedammer2006-ops/Downly/releases/download/v1.1.4/Downly-Setup-1.1.4.exe",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Elsaeed Ahmed Amer", "jobTitle": "Software Engineer / Full Stack Developer" }
@@ -35,25 +37,45 @@
 </script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: #1b2a4a; background: #f7f9fc; line-height: 1.6; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: #1b2a4a; background: #f7f9fc; line-height: 1.65; }
   .hero { background: #1b2a4a; color: #fff; text-align: center; padding: 64px 20px 56px; }
-  .hero img.logo { width: 110px; height: 110px; }
-  .hero h1 { font-size: 48px; letter-spacing: .5px; margin-top: 10px; }
-  .hero p { color: #c9d4e8; max-width: 560px; margin: 12px auto 28px; font-size: 17px; }
-  .btn { display: inline-block; background: #F26922; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 14px 34px; border-radius: 10px; }
+  .hero img.logo { width: 115px; height: 115px; }
+  .hero h1 { font-size: 50px; letter-spacing: .5px; margin-top: 10px; }
+  .hero p { color: #c9d4e8; max-width: 580px; margin: 12px auto 28px; font-size: 17px; }
+  .btn { display: inline-block; background: #F26922; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 15px 36px; border-radius: 10px; box-shadow: 0 8px 24px rgba(242,105,34,.35); }
   .btn:hover { background: #d9551a; }
-  .platforms { display: flex; justify-content: center; gap: 36px; flex-wrap: wrap; margin-top: 40px; }
-  .platforms figure { width: 84px; text-align: center; }
-  .platforms img { width: 44px; height: 44px; }
+  .platforms { display: flex; justify-content: center; gap: 38px; flex-wrap: wrap; margin-top: 42px; }
+  .platforms figure { width: 86px; text-align: center; background: transparent; }
+  .platforms img { width: 46px; height: 46px; }
   .platforms figcaption { margin-top: 6px; font-weight: 600; font-size: 14px; color: #e6ecf7; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
-  h2 { font-size: 24px; margin-bottom: 16px; }
-  ul.features { list-style: none; margin-bottom: 40px; }
-  ul.features li { background: #fff; border: 1px solid #e3e9f2; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; font-size: 15px; }
-  ul.features li::before { content: "✓"; color: #F26922; font-weight: 700; margin-right: 10px; }
-  .tech { font-size: 15px; color: #46587a; margin-bottom: 8px; }
-  footer { text-align: center; padding: 28px 20px 40px; color: #6b7a99; font-size: 14px; }
+  main { max-width: 780px; margin: 0 auto; padding: 52px 20px 8px; }
+  section { margin-bottom: 48px; }
+  h2 { font-size: 25px; margin-bottom: 14px; }
+  h2 .accent { color: #F26922; }
+  section p { color: #33456b; font-size: 15.5px; margin-bottom: 12px; }
+  .dev-card { background: #fff; border: 1px solid #e3e9f2; border-left: 5px solid #F26922; border-radius: 12px; padding: 22px 24px; }
+  .dev-card h3 { font-size: 20px; }
+  .dev-card .role { color: #F26922; font-weight: 700; font-size: 14px; margin-bottom: 10px; }
+  .dev-card p { margin-bottom: 0; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .feature { background: #fff; border: 1px solid #e3e9f2; border-radius: 12px; padding: 18px 20px; }
+  .feature h3 { font-size: 16px; margin-bottom: 5px; }
+  .feature p { font-size: 13.5px; color: #5a6c8f; margin-bottom: 0; }
+  .stack { background: #1b2a4a; color: #dbe5f5; border-radius: 12px; padding: 24px 26px; overflow-x: auto; }
+  .stack pre { font-family: Consolas, "Courier New", monospace; font-size: 13.5px; line-height: 1.75; white-space: pre; }
+  .stack .root { color: #fff; font-weight: 700; }
+  .stack .branch { color: #F26922; font-weight: 700; }
+  .cta { background: #1b2a4a; color: #fff; text-align: center; border-radius: 16px; padding: 44px 24px; margin-bottom: 52px; }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: #c9d4e8; font-size: 15px; margin-bottom: 24px; }
+  .cta .note { margin-top: 16px; margin-bottom: 0; font-size: 13px; color: #93a5c4; }
+  footer { text-align: center; padding: 10px 20px 42px; color: #6b7a99; font-size: 14px; }
   footer b { color: #1b2a4a; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 40px; }
+    .features { grid-template-columns: 1fr; }
+    .platforms { gap: 22px; }
+  }
 </style>
 </head>
 <body>
@@ -72,18 +94,63 @@
 </header>
 
 <main>
-  <h2>Features</h2>
-  <ul class="features">
-    <li>Download videos and photos in multiple qualities, or audio only</li>
-    <li>Shorts cutter: split any video into 30s / 1min / 3min parts</li>
-    <li>Vertical 9:16 mode with crop (drag to position) or blurred background</li>
-    <li>Fast parallel downloading and cutting, with speed and ETA</li>
-    <li>No sign-up, no ads — paste the link and download</li>
-    <li>Windows app with automatic updates</li>
-  </ul>
 
-  <h2>Built With</h2>
-  <p class="tech">TypeScript · React · Tailwind CSS · Vite · Node.js · Express · Electron · yt-dlp · FFmpeg</p>
+  <section>
+    <h2>About the <span class="accent">Developer</span></h2>
+    <div class="dev-card">
+      <h3>Elsaeed Ahmed Amer</h3>
+      <div class="role">Software Engineer / Full Stack Developer</div>
+      <p>I build complete products end to end: clean, fast interfaces on the front, reliable APIs and engines on the back, and polished desktop apps that feel native. Downly is one of my projects — designed, built and maintained by me from the first line of code to the installer you download.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>About <span class="accent">Downly</span></h2>
+    <p>Downly is a free Windows app that makes downloading simple: paste a link from YouTube, Instagram, Facebook or TikTok, and the platform is detected automatically with a live preview. Choose the quality you want — from 360p up to 1080p and beyond — or download the audio only, pick the folder, and the file lands on your device.</p>
+    <p>It also includes a built-in <b>Shorts cutter</b>: split any video into 30-second, 1-minute or 3-minute parts, keep the original size or convert to vertical 9:16 with drag-to-position crop or a blurred background — ready to publish. No sign-up, no ads, and the app updates itself automatically.</p>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature"><h3>Multiple qualities</h3><p>Videos and photos from 360p to 1080p and higher, or audio only.</p></div>
+      <div class="feature"><h3>Shorts cutter</h3><p>Split any video into 30s / 1min / 3min parts at your chosen quality.</p></div>
+      <div class="feature"><h3>Vertical mode</h3><p>9:16 output with drag-to-position crop or blurred-background fill.</p></div>
+      <div class="feature"><h3>Fast by design</h3><p>Parallel downloading and cutting, with live speed and ETA.</p></div>
+      <div class="feature"><h3>No sign-up, no ads</h3><p>Paste the link, choose, download. Nothing else in the way.</p></div>
+      <div class="feature"><h3>Automatic updates</h3><p>The Windows app checks for new versions and updates itself.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tech Stack</h2>
+    <div class="stack"><pre><span class="root">Downly</span>
+├── <span class="branch">Frontend</span>
+│   ├── TypeScript · TSX · HTML · CSS
+│   ├── React 18 · React DOM
+│   ├── Tailwind CSS v4
+│   └── Vite · @tailwindcss/vite · @vitejs/plugin-react
+├── <span class="branch">Backend</span>
+│   ├── TypeScript · Node.js
+│   ├── Express · CORS
+│   ├── yt-dlp · FFmpeg
+│   └── Server-Sent Events (live progress)
+├── <span class="branch">Desktop</span>
+│   ├── Electron
+│   ├── electron-builder · NSIS installer
+│   └── electron-updater (auto-update)
+└── <span class="branch">Tools</span>
+    ├── npm
+    └── Git · GitHub · GitHub Releases · GitHub Pages</pre></div>
+  </section>
+
+  <div class="cta">
+    <h2>Get Downly</h2>
+    <p>Free for Windows — download it and start in seconds.</p>
+    <a class="btn" href="https://github.com/elsaeedammer2006-ops/Downly/releases/download/v1.1.4/Downly-Setup-1.1.4.exe">Download Downly for Windows</a>
+    <p class="note">Version 1.1.4 · Automatic updates included</p>
+  </div>
+
 </main>
 
 <footer>
